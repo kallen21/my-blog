@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Growth of Computers & IT Careers</title>
+  <link rel="stylesheet" href="style.css">
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      line-height: 1.7;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #2c3e50, #3498db);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #2c3e50;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f1c40f;
+    }
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+    article {
+      background: #fff;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    article img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    article h2 {
+      color: #2c3e50;
+      margin-top: 0;
+    }
+    article small {
+      color: #777;
+    }
+    footer {
+      text-align: center;
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Computers & IT Careers</h1>
+    <p>The rapid growth of computers in the industry and the future of IT professionals</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Articles</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+    <article>
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Computer Industry">
+      <h2>The Rapid Growth of Computers in the Industry</h2>
+      <p><small>Posted on September 16, 2025</small></p>
+      <p>
+        Over the past few decades, computers have transformed every corner of the industry. 
+        From manufacturing to healthcare, finance to education, the use of technology has 
+        drastically improved efficiency, accuracy, and communication. Companies now rely on 
+        computers for data processing, automation, artificial intelligence, and even 
+        decision-making. This digital revolution continues to reshape how industries operate, 
+        making technology one of the most essential tools in modern society.
+      </p>
+    </article>
+
+    <article>
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="IT Careers Future">
+      <h2>The Future Career of IT in Today's World</h2>
+      <p><small>Posted on September 16, 2025</small></p>
+      <p>
+        As industries evolve with technology, the demand for skilled IT professionals grows 
+        rapidly. Careers in software development, cybersecurity, data science, cloud 
+        computing, and artificial intelligence are in high demand worldwide. The IT field is 
+        no longer limited to technical roles—it also opens opportunities in business, 
+        research, and innovation. In today’s world, pursuing a career in IT means being part 
+        of a dynamic and future-ready profession that drives progress across industries.
+      </p>
+    </article>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 My IT Blog. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
